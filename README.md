@@ -154,12 +154,6 @@ Linux                    1 hr 27 mins        █░░░░░░░░░░�
 Opus                     6,789 lines         ████████████████████░░░░░   79.54 % 
 GPT                      1,746 lines         █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,846 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
