@@ -154,12 +154,6 @@ Opus                     15,233 lines        ███████████�
 GPT                      812 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
 Fable                    405 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,782 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
