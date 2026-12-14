@@ -78,13 +78,13 @@ const monra = {
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-34.63%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-34.66%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 430.9 kB Used in GitHub's Storage 
+> 📦 433.8 kB Used in GitHub's Storage 
  > 
-> 🏆 12,876 Contributions in the Year 2026
+> 🏆 12,897 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -95,21 +95,21 @@ const monra = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                26496 commits       ██████░░░░░░░░░░░░░░░░░░░   25.51 % 
-🌆 Daytime                40392 commits       ██████████░░░░░░░░░░░░░░░   38.88 % 
-🌃 Evening                23794 commits       ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
-🌙 Night                  13194 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.70 % 
+🌞 Morning                26497 commits       ██████░░░░░░░░░░░░░░░░░░░   25.50 % 
+🌆 Daytime                40405 commits       ██████████░░░░░░░░░░░░░░░   38.88 % 
+🌃 Evening                23805 commits       ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
+🌙 Night                  13212 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   16301 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Tuesday                  21022 commits       █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
-Wednesday                20288 commits       █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
-Thursday                 21466 commits       █████░░░░░░░░░░░░░░░░░░░░   20.67 % 
-Friday                   13751 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
-Saturday                 5542 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
-Sunday                   5506 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
+Monday                   16332 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
+Tuesday                  21027 commits       █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
+Wednesday                20290 commits       █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
+Thursday                 21466 commits       █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
+Friday                   13751 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
+Saturday                 5542 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+Sunday                   5511 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
 ```
 
 
@@ -119,42 +119,48 @@ Sunday                   5506 commits        █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    17 hrs 20 mins      █████████████░░░░░░░░░░░░   51.74 % 
-Markdown                 10 hrs 11 mins      ████████░░░░░░░░░░░░░░░░░   30.39 % 
-JavaScript               1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
-TypeScript               1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
-Text                     1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
+Other                    16 hrs 43 mins      █████████████░░░░░░░░░░░░   51.42 % 
+Markdown                 9 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   30.16 % 
+JavaScript               1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+TypeScript               1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
+Text                     1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
 
 🐱‍💻 Projects: 
-monrapps                 8 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.11 % 
-Terminal                 6 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
-wlm-infra                5 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
-firmware_nb_iot          2 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
-dotfiles                 2 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+monrapps                 8 hrs 34 mins       ███████░░░░░░░░░░░░░░░░░░   26.36 % 
+Terminal                 6 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
+wlm-infra                5 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
+firmware_nb_iot          2 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
+dotfiles                 2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
 
 💻 Operating System: 
-WSL                      31 hrs 43 mins      ████████████████████████░   94.68 % 
-Mac                      1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
-Linux                    20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+WSL                      31 hrs 11 mins      ████████████████████████░   95.93 % 
+Mac                      41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
+Linux                    37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 2 mins (83.68%)
+⏱ AI Coding Time: 27 hrs 1 min (83.14%)
 
-✍️ 8,449 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 8,448 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 36,079,642 Input Tokens, 5,308,989 Output Tokens
+🔤 35,721,104 Input Tokens, 5,216,584 Output Tokens
 
-💵 $575.26 Estimated AI Cost This Week
+💵 $570.33 Estimated AI Cost This Week
 
-🧠 57 AI Sessions, 134 AI Prompts
+🧠 53 AI Sessions, 129 AI Prompts
 
 Opus                     7,477 lines         ██████████████████████░░░   86.91 % 
 GPT                      955 lines           ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
 Fable                    171 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 2,140 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -170,5 +176,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 22:48:34 UTC
+ Last Updated on 14/12/2026 14:32:43 UTC
 <!--END_SECTION:waka-->
