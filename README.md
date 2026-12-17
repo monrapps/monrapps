@@ -72,19 +72,19 @@ const monra = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C873%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C879%20hrs%2017%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-670%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-682%20hrs%2049%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.07%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.11%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 425.1 kB Used in GitHub's Storage 
+> 📦 425.2 kB Used in GitHub's Storage 
  > 
-> 🏆 12,998 Contributions in the Year 2026
+> 🏆 13,023 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -95,21 +95,21 @@ const monra = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                26812 commits       ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
-🌆 Daytime                41122 commits       ██████████░░░░░░░░░░░░░░░   38.87 % 
-🌃 Evening                24523 commits       ██████░░░░░░░░░░░░░░░░░░░   23.18 % 
-🌙 Night                  13344 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+🌞 Morning                26871 commits       ██████░░░░░░░░░░░░░░░░░░░   25.31 % 
+🌆 Daytime                41310 commits       ██████████░░░░░░░░░░░░░░░   38.92 % 
+🌃 Evening                24613 commits       ██████░░░░░░░░░░░░░░░░░░░   23.19 % 
+🌙 Night                  13356 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   16511 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
-Tuesday                  21555 commits       █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
-Wednesday                20781 commits       █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
-Thursday                 21726 commits       █████░░░░░░░░░░░░░░░░░░░░   20.53 % 
-Friday                   13974 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-Saturday                 5675 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
-Sunday                   5579 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Monday                   16558 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
+Tuesday                  21609 commits       █████░░░░░░░░░░░░░░░░░░░░   20.36 % 
+Wednesday                20867 commits       █████░░░░░░░░░░░░░░░░░░░░   19.66 % 
+Thursday                 21814 commits       █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
+Friday                   14010 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+Saturday                 5691 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+Sunday                   5601 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
 ```
 
 
@@ -156,14 +156,20 @@ Opus                     7,966 lines         ███████████�
 GPT                      1,768 lines         ████░░░░░░░░░░░░░░░░░░░░░   17.85 % 
 Fable                    171 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 2,399 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               27 repos            █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
-Python                   24 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
-Shell                    11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
+TypeScript               28 repos            █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
+Python                   24 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
+Shell                    11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
 Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
 Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
 ```
@@ -171,5 +177,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 10:47:46 UTC
+ Last Updated on 17/12/2026 06:46:57 UTC
 <!--END_SECTION:waka-->
