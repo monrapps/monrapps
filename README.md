@@ -78,38 +78,38 @@ const monra = {
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.19%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.23%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 425.2 kB Used in GitHub's Storage 
  > 
-> 🏆 13,035 Contributions in the Year 2026
+> 🏆 13,122 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 34 Public Repositories 
  > 
-> 🔑 44 Private Repositories 
+> 🔑 47 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                26875 commits       ██████░░░░░░░░░░░░░░░░░░░   25.30 % 
-🌆 Daytime                41368 commits       ██████████░░░░░░░░░░░░░░░   38.94 % 
-🌃 Evening                24630 commits       ██████░░░░░░░░░░░░░░░░░░░   23.19 % 
-🌙 Night                  13357 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+🌞 Morning                26889 commits       ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
+🌆 Daytime                41377 commits       ██████████░░░░░░░░░░░░░░░   38.92 % 
+🌃 Evening                24668 commits       ██████░░░░░░░░░░░░░░░░░░░   23.20 % 
+🌙 Night                  13375 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   16558 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
-Tuesday                  21623 commits       █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
-Wednesday                20876 commits       █████░░░░░░░░░░░░░░░░░░░░   19.65 % 
-Thursday                 21856 commits       █████░░░░░░░░░░░░░░░░░░░░   20.57 % 
-Friday                   14017 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
-Saturday                 5691 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
-Sunday                   5609 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
+Monday                   16563 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
+Tuesday                  21634 commits       █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
+Wednesday                20928 commits       █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
+Thursday                 21854 commits       █████░░░░░░░░░░░░░░░░░░░░   20.56 % 
+Friday                   14021 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
+Saturday                 5688 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
+Sunday                   5621 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
 ```
 
 
@@ -157,20 +157,26 @@ GPT                      2,221 lines         █████░░░░░░�
 Fable                    171 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 2,081 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               28 repos            █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
-Python                   24 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-Shell                    11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
-Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
-Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+TypeScript               28 repos            █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
+Python                   26 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
+C++                      21 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+Shell                    12 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
+Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 ```
 
 
 
 
- Last Updated on 18/12/2026 00:19:39 UTC
+ Last Updated on 18/12/2026 06:09:43 UTC
 <!--END_SECTION:waka-->
