@@ -78,13 +78,13 @@ const monra = {
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.22%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.24%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 485.5 kB Used in GitHub's Storage 
+> 📦 485.8 kB Used in GitHub's Storage 
  > 
-> 🏆 13,161 Contributions in the Year 2026
+> 🏆 13,167 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -95,9 +95,9 @@ const monra = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                26907 commits       ██████░░░░░░░░░░░░░░░░░░░   25.30 % 
+🌞 Morning                26907 commits       ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
 🌆 Daytime                41397 commits       ██████████░░░░░░░░░░░░░░░   38.92 % 
-🌃 Evening                24680 commits       ██████░░░░░░░░░░░░░░░░░░░   23.20 % 
+🌃 Evening                24686 commits       ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
 🌙 Night                  13385 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
 ```
 📅 **I'm Most Productive on Thursday** 
@@ -109,7 +109,7 @@ Wednesday                20932 commits       █████░░░░░░�
 Thursday                 21866 commits       █████░░░░░░░░░░░░░░░░░░░░   20.56 % 
 Friday                   14032 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
 Saturday                 5720 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
-Sunday                   5631 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+Sunday                   5637 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
 ```
 
 
@@ -157,6 +157,12 @@ GPT                      1,510 lines         █████████░░�
 Fable                    402 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 1,768 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -172,5 +178,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 23:29:44 UTC
+ Last Updated on 21/12/2026 06:15:43 UTC
 <!--END_SECTION:waka-->
