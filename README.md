@@ -78,13 +78,13 @@ const monra = {
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.23%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.26%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 482.3 kB Used in GitHub's Storage 
+> 📦 482.6 kB Used in GitHub's Storage 
  > 
-> 🏆 13,194 Contributions in the Year 2026
+> 🏆 13,199 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -95,20 +95,20 @@ const monra = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                26893 commits       ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
-🌆 Daytime                41363 commits       ██████████░░░░░░░░░░░░░░░   38.89 % 
-🌃 Evening                24682 commits       ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
-🌙 Night                  13410 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+🌞 Morning                26907 commits       ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
+🌆 Daytime                41391 commits       ██████████░░░░░░░░░░░░░░░   38.90 % 
+🌃 Evening                24688 commits       ██████░░░░░░░░░░░░░░░░░░░   23.20 % 
+🌙 Night                  13410 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   16570 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
-Tuesday                  21630 commits       █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
-Wednesday                20923 commits       █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
-Thursday                 21840 commits       █████░░░░░░░░░░░░░░░░░░░░   20.54 % 
-Friday                   14031 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
-Saturday                 5717 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
+Monday                   16582 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+Tuesday                  21636 commits       █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+Wednesday                20929 commits       █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
+Thursday                 21860 commits       █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
+Friday                   14032 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
+Saturday                 5720 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
 Sunday                   5637 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
 ```
 
@@ -157,6 +157,12 @@ GPT                      1,535 lines         ██████████░�
 Fable                    402 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 1,831 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -172,5 +178,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 16:54:03 UTC
+ Last Updated on 22/12/2026 02:44:39 UTC
 <!--END_SECTION:waka-->
