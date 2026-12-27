@@ -72,9 +72,9 @@ const monra = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C897%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C912%20hrs%2045%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-738%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-759%20hrs-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -82,9 +82,9 @@ const monra = {
 
 **🐱 My GitHub Data** 
 
-> 📦 687.4 kB Used in GitHub's Storage 
+> 📦 687.6 kB Used in GitHub's Storage 
  > 
-> 🏆 13,622 Contributions in the Year 2026
+> 🏆 13,624 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -98,7 +98,7 @@ const monra = {
 🌞 Morning                26977 commits       ██████░░░░░░░░░░░░░░░░░░░   25.19 % 
 🌆 Daytime                41632 commits       ██████████░░░░░░░░░░░░░░░   38.88 % 
 🌃 Evening                24943 commits       ██████░░░░░░░░░░░░░░░░░░░   23.29 % 
-🌙 Night                  13532 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.64 % 
+🌙 Night                  13534 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.64 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
@@ -109,7 +109,7 @@ Wednesday                20997 commits       █████░░░░░░�
 Thursday                 21971 commits       █████░░░░░░░░░░░░░░░░░░░░   20.52 % 
 Friday                   14210 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
 Saturday                 5785 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
-Sunday                   5664 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+Sunday                   5666 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
 ```
 
 
@@ -119,44 +119,50 @@ Sunday                   5664 commits        █░░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    28 hrs 4 mins       █████████████████░░░░░░░░   69.45 % 
-Markdown                 7 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   19.70 % 
-Python                   1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
-Text                     1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
-Kotlin                   41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+Other                    29 hrs 25 mins      █████████████░░░░░░░░░░░░   52.71 % 
+Java                     8 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
+Markdown                 7 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+Python                   4 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
+YAML                     1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
 
 🐱‍💻 Projects: 
-street-rod-3d            14 hrs 41 mins      █████████░░░░░░░░░░░░░░░░   36.33 % 
-aa-torque                9 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   24.07 % 
-Street Rod 1             6 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
-Terminal                 2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
-testesHW                 1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
+aa-torque                22 hrs 12 mins      ██████████░░░░░░░░░░░░░░░   39.79 % 
+street-rod-3d            18 hrs 2 mins       ████████░░░░░░░░░░░░░░░░░   32.32 % 
+super-trunfo             4 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+Street Rod 1             2 hrs 42 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
+Terminal                 2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
 
 💻 Operating System: 
-Linux                    19 hrs 36 mins      ████████████░░░░░░░░░░░░░   48.48 % 
-WSL                      13 hrs 44 mins      ████████░░░░░░░░░░░░░░░░░   33.97 % 
-Windows                  6 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
-Mac                      55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+Linux                    26 hrs 47 mins      ████████████░░░░░░░░░░░░░   47.98 % 
+WSL                      24 hrs 45 mins      ███████████░░░░░░░░░░░░░░   44.35 % 
+Windows                  3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
+Mac                      55 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 38 hrs 49 mins (96.04%)
+⏱ AI Coding Time: 54 hrs 13 mins (97.13%)
 
-✍️ 4,897 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 8,089 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 32,092,638 Input Tokens, 6,025,231 Output Tokens
+🔤 41,375,975 Input Tokens, 7,962,491 Output Tokens
 
-💵 $2036.66 Estimated AI Cost This Week
+💵 $2450.78 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 97 AI Prompts
+🧠 31 AI Sessions, 101 AI Prompts
 
-GPT                      2,983 lines         ██████████████░░░░░░░░░░░   57.33 % 
-Fable                    971 lines           █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
-Opus                     908 lines           ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
-Sonnet                   341 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
+GPT                      4,943 lines         ███████████████░░░░░░░░░░   61.07 % 
+Opus                     1,839 lines         ██████░░░░░░░░░░░░░░░░░░░   22.72 % 
+Fable                    971 lines           ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Sonnet                   341 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.21 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 1,173 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -172,5 +178,5 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 06:38:02 UTC
+ Last Updated on 27/12/2026 15:25:00 UTC
 <!--END_SECTION:waka-->
