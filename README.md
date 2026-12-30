@@ -157,12 +157,6 @@ Opus                     1,984 lines         ████░░░░░░░�
 Sonnet                   341 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
 Fable                    79 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 761 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
